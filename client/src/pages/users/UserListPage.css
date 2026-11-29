@@ -1,0 +1,97 @@
+.user-list-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.user-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px !important;
+  flex-wrap: wrap;
+}
+
+.user-search-box {
+  flex: 1;
+  min-width: 240px;
+}
+
+.user-search-icon {
+  color: var(--text-muted);
+}
+
+.user-filter-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.user-filter-select {
+  min-width: 160px !important;
+}
+
+.user-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-avatar {
+  width: 36px !important;
+  height: 36px !important;
+  font-size: 0.8125rem !important;
+  font-weight: 600 !important;
+  background-color: var(--primary-bg) !important;
+  color: var(--primary) !important;
+}
+
+.user-name-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-name-text {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.user-phone-text {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.user-email-text {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.user-role-chip {
+  font-weight: 600 !important;
+  font-size: 0.75rem !important;
+}
+
+.user-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+@media (max-width: 768px) {
+  .user-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .user-filter-group {
+    width: 100%;
+  }
+
+  .user-filter-select {
+    flex: 1;
+    min-width: 135px !important;
+  }
+}

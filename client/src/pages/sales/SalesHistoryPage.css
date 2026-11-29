@@ -1,0 +1,77 @@
+.sales-history-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sales-toolbar {
+  padding: 16px 20px !important;
+}
+
+.sales-search-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.sales-search-box {
+  flex: 1.3;
+  min-width: 230px;
+}
+
+.sales-search-icon {
+  color: var(--text-muted);
+}
+
+.sales-filter-select {
+  min-width: 160px !important;
+}
+
+.sales-date-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sales-date-icon {
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.sales-date-input {
+  min-width: 145px;
+}
+
+.sales-invoice-code {
+  font-weight: 700;
+  color: var(--primary);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.sales-total-amount {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.sales-row-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+@media (max-width: 768px) {
+  .sales-search-box,
+  .sales-filter-select,
+  .sales-date-group {
+    width: 100%;
+    min-width: 100% !important;
+  }
+
+  .sales-date-input {
+    flex: 1;
+    min-width: 130px;
+  }
+}

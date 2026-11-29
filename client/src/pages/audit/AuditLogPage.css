@@ -1,0 +1,167 @@
+.audit-log-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.audit-count-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background-color: var(--primary-bg);
+  color: var(--primary-dark);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.audit-filters-card {
+  padding: 16px 20px;
+}
+
+.audit-filters-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr auto;
+  gap: 12px;
+  align-items: center;
+}
+
+.audit-reset-btn {
+  height: 40px;
+  white-space: nowrap;
+}
+
+.audit-table-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.audit-user-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.audit-user-name {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.875rem;
+}
+
+.audit-user-email {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.audit-action-badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-main);
+  border: 1px solid var(--border-color);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.audit-module-chip {
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.audit-module-chip--auth {
+  background-color: #ede9fe !important;
+  color: #5b21b6 !important;
+}
+
+.audit-module-chip--user {
+  background-color: #dbeafe !important;
+  color: #1d4ed8 !important;
+}
+
+.audit-module-chip--product {
+  background-color: #e0f2fe !important;
+  color: #0369a1 !important;
+}
+
+.audit-module-chip--category {
+  background-color: #f3e8ff !important;
+  color: #7e22ce !important;
+}
+
+.audit-module-chip--customer {
+  background-color: #dcfce7 !important;
+  color: #15803d !important;
+}
+
+.audit-module-chip--inventory {
+  background-color: #fef3c7 !important;
+  color: #b45309 !important;
+}
+
+.audit-module-chip--sale {
+  background-color: #dcfce7 !important;
+  color: #166534 !important;
+}
+
+.audit-module-chip--refund {
+  background-color: #fee2e2 !important;
+  color: #b91c1c !important;
+}
+
+.audit-module-chip--settings {
+  background-color: #f1f5f9 !important;
+  color: #334155 !important;
+}
+
+.audit-description-text {
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  line-height: 1.45;
+  display: block;
+  max-width: 440px;
+}
+
+.audit-date-text {
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+  white-space: nowrap;
+}
+
+.audit-restricted-card {
+  padding: 48px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.audit-restricted-icon {
+  color: var(--warning);
+}
+
+.audit-restricted-card h3 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 1.125rem;
+}
+
+.audit-restricted-card p {
+  margin: 0;
+  font-size: 0.9375rem;
+}
+
+@media (max-width: 1080px) {
+  .audit-filters-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .audit-filters-grid {
+    grid-template-columns: 1fr;
+  }
+}

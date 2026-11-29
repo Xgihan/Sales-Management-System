@@ -1,0 +1,212 @@
+.sale-detail-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sale-detail-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sale-detail-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.sale-detail-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sale-detail-section-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.sale-detail-meta-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sale-detail-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.sale-detail-meta-row strong {
+  color: var(--text-primary);
+}
+
+.sale-detail-invoice-code {
+  color: var(--primary) !important;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.sale-detail-notes-box {
+  margin-top: 4px;
+  padding: 10px 12px;
+  background-color: var(--bg-main);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+}
+
+.sale-detail-notes-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.sale-detail-notes-text {
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  margin-top: 4px;
+  white-space: pre-line;
+}
+
+.sale-detail-item-name {
+  font-weight: 600 !important;
+  color: var(--text-primary) !important;
+}
+
+.sale-detail-sku {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.sale-detail-line-total {
+  font-weight: 700 !important;
+  color: var(--text-primary) !important;
+}
+
+.sale-detail-totals-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 8px;
+}
+
+.sale-detail-totals-box {
+  width: 100%;
+  max-width: 340px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: var(--bg-main);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 16px;
+}
+
+.sale-detail-total-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.sale-detail-total-grand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  padding-top: 4px;
+}
+
+.sale-detail-total-net {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.sale-detail-dialog-content {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 8px !important;
+}
+
+.sale-detail-dialog-hint {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.sale-detail-dialog-actions {
+  padding: 12px 24px 20px !important;
+  gap: 8px;
+}
+
+.sale-refund-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 240px;
+  overflow-y: auto;
+  padding: 8px;
+  background-color: var(--bg-main);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+}
+
+.sale-refund-item-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 8px;
+  background-color: var(--bg-surface);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-light);
+}
+
+.sale-refund-item-label {
+  display: flex;
+  flex-direction: column;
+}
+
+.sale-refund-item-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.sale-refund-item-meta {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.sale-refund-qty-input {
+  width: 105px !important;
+  flex-shrink: 0;
+}
+
+.sale-refund-controls-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+@media (max-width: 768px) {
+  .sale-detail-info-grid {
+    grid-template-columns: 1fr;
+  }
+}

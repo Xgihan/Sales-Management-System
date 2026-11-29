@@ -1,0 +1,123 @@
+.stat-card {
+  position: relative;
+  overflow: hidden;
+  background: #FFFFFF;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-card);
+  box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  -webkit-backdrop-filter: blur(var(--sp-glass-panel-blur)) saturate(var(--sp-glass-panel-saturation));
+  backdrop-filter: blur(var(--sp-glass-panel-blur)) saturate(var(--sp-glass-panel-saturation));
+  transition: var(--transition);
+}
+
+.stat-card:hover {
+  border-color: rgba(129, 140, 248, 0.58);
+  box-shadow: 0 14px 30px rgba(79, 70, 229, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  transform: translateY(-2px);
+}
+
+.stat-card::before {
+  position: absolute;
+  top: 0;
+  left: 20px;
+  width: 52px;
+  height: 3px;
+  background: var(--primary);
+  border-radius: 0 0 4px 4px;
+  content: '';
+}
+
+.stat-card-body {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.stat-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.stat-card-label {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.stat-card-value {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  word-break: break-word;
+}
+
+.stat-card-trend {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.stat-card-trend--up {
+  color: var(--success);
+}
+
+.stat-card-trend--down {
+  color: var(--error);
+}
+
+.stat-card-trend-label {
+  font-weight: 400;
+  color: var(--text-muted);
+  margin-left: 2px;
+}
+
+.stat-card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stat-card-icon--primary {
+  background-color: var(--primary-bg);
+  color: var(--primary);
+}
+
+.stat-card-icon--success {
+  background-color: var(--success-light);
+  color: var(--success);
+}
+
+.stat-card-icon--warning {
+  background-color: var(--warning-light);
+  color: var(--warning);
+}
+
+.stat-card-icon--error {
+  background-color: var(--error-light);
+  color: var(--error);
+}
+
+.stat-card-icon--info {
+  background-color: var(--info-light);
+  color: var(--info);
+}
+
+@media (max-width: 640px) {
+  .stat-card-icon {
+    width: 42px;
+    height: 42px;
+  }
+}

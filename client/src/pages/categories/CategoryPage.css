@@ -1,0 +1,84 @@
+.category-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.category-toolbar {
+  padding: 16px 20px !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.category-search-box {
+  width: 100%;
+  max-width: 420px;
+}
+
+.category-search-icon {
+  color: var(--text-muted);
+}
+
+.category-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.category-icon-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  background-color: var(--primary-bg);
+  color: var(--primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.category-name-text {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.category-description-text {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.category-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+.category-dialog-title {
+  font-weight: 700 !important;
+  color: var(--text-primary);
+}
+
+.category-dialog-content {
+  padding-top: 20px !important;
+  padding-bottom: 20px !important;
+}
+
+.category-dialog-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.category-dialog-actions {
+  padding: 14px 24px !important;
+  gap: 8px;
+}
+
+@media (max-width: 640px) {
+  .category-search-box {
+    max-width: 100%;
+  }
+}

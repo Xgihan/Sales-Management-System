@@ -1,0 +1,86 @@
+.customer-list-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.customer-toolbar {
+  padding: 16px 20px !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.customer-search-box {
+  width: 100%;
+  max-width: 440px;
+}
+
+.customer-search-icon {
+  color: var(--text-muted);
+}
+
+.customer-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.customer-avatar-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--primary-bg);
+  color: var(--primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.customer-name-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.customer-name-text {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.customer-location-text {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.customer-contact-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-primary);
+  font-size: 0.875rem;
+}
+
+.customer-contact-icon {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.customer-empty-val {
+  color: var(--text-muted);
+}
+
+.customer-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+@media (max-width: 640px) {
+  .customer-search-box {
+    max-width: 100%;
+  }
+}

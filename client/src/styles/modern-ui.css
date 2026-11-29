@@ -1,0 +1,393 @@
+/* Shared application component treatments use the tokens in variables.css. */
+
+html { background: var(--ui-page); }
+body {
+  color: var(--ui-ink);
+  background: var(--ui-page);
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+}
+::selection { color: var(--sp-selection-ink); background: var(--sp-selection-bg); }
+:focus-visible { outline: 3px solid var(--ui-ring); outline-offset: 2px; }
+
+.admin-layout,
+.admin-main-content {
+  background: var(--ui-page) !important;
+}
+.admin-content-inner {
+  max-width: 1680px;
+  padding: clamp(20px, 2.4vw, 36px);
+}
+.admin-content-inner .page-container { max-width: none; }
+.admin-content-inner :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--ui-ink);
+  font-family: var(--font-family);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  line-height: 1.35;
+}
+.admin-content-inner .page-header-title {
+  color: var(--ui-ink) !important;
+  font-size: clamp(1.55rem, 1.4rem + 0.5vw, 1.9rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+}
+.admin-content-inner .page-header-subtitle {
+  color: var(--ui-muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+.admin-content-inner :is(p, td, th, label, input, textarea, select, button, .MuiTypography-root) {
+  font-family: var(--font-family);
+}
+.admin-content-inner :is(p, .MuiTypography-body1) { line-height: 1.6; }
+.admin-content-inner :is(.data-table .MuiTableCell-root, .MuiInputBase-root) { font-size: var(--font-size-sm); }
+.admin-content-inner .data-table .MuiTableHead-root .MuiTableCell-head { font-size: var(--font-size-xs); }
+.admin-content-inner .page-header-title,
+.admin-content-inner .dashboard-page .page-header-title,
+.admin-content-inner .customer-purchases-title,
+.app-header .header-page-title {
+  color: var(--ui-ink) !important;
+  background: none !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+.admin-content-inner .page-header-subtitle { color: var(--ui-muted); }
+.admin-content-inner :is(.dashboard-page.page-container, .product-list-page)::before { display: none; }
+
+/* Shared panels and data surfaces */
+.admin-content-inner :is(
+  .card, .stat-card, .dashboard-card, .category-toolbar, .customer-toolbar,
+  .product-toolbar, .invoice-toolbar, .pos-products-toolbar,
+  .inventory-toolbar, .movements-toolbar, .notifications-toolbar,
+  .reports-toolbar, .sales-toolbar, .user-toolbar, .audit-filters-card,
+  .audit-table-card, .audit-restricted-card, .customer-form-card,
+  .product-form-main, .product-form-sidebar, .user-form-card, .sale-detail-card,
+  .reports-chart-card, .notification-card, .profile-summary-card,
+  .profile-form-card, .settings-section, .settings-restricted-card,
+  .pos-products-panel, .pos-cart-panel, .invoice-sheet, .data-table-wrapper
+) {
+  color: var(--ui-ink);
+  background: var(--ui-surface) !important;
+  border: 1px solid var(--ui-border) !important;
+  border-radius: 14px;
+  box-shadow: var(--ui-shadow) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+/* Frosted glass treatment for information cards and data table surfaces. */
+.admin-layout .admin-content-inner :is(
+  .card, .stat-card, .dashboard-card, .category-toolbar, .customer-toolbar,
+  .product-toolbar, .invoice-toolbar, .pos-products-toolbar,
+  .inventory-toolbar, .movements-toolbar, .notifications-toolbar,
+  .reports-toolbar, .sales-toolbar, .user-toolbar, .audit-filters-card,
+  .audit-table-card, .audit-restricted-card, .customer-form-card,
+  .product-form-main, .product-form-sidebar, .user-form-card, .sale-detail-card,
+  .reports-chart-card, .notification-card, .profile-summary-card,
+  .profile-form-card, .settings-section, .settings-restricted-card,
+  .pos-products-panel, .pos-cart-panel, .invoice-sheet, .data-table-wrapper
+) {
+  background-color: var(--sp-glass-panel-bg) !important;
+  border-color: var(--sp-glass-panel-border) !important;
+  box-shadow: var(--sp-glass-panel-shadow) !important;
+  -webkit-backdrop-filter: blur(var(--sp-glass-panel-blur)) saturate(var(--sp-glass-panel-saturation)) !important;
+  backdrop-filter: blur(var(--sp-glass-panel-blur)) saturate(var(--sp-glass-panel-saturation)) !important;
+}
+.admin-layout .admin-content-inner .dashboard-page :is(.card, .stat-card, .dashboard-card) {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  border-color: rgba(232, 234, 245, 0.92) !important;
+  box-shadow: 0 4px 14px rgba(37, 45, 99, 0.045), inset 0 1px rgba(255, 255, 255, 0.82) !important;
+  -webkit-backdrop-filter: blur(12px) saturate(125%) !important;
+  backdrop-filter: blur(12px) saturate(125%) !important;
+}
+.admin-layout .admin-content-inner .data-table-wrapper {
+  overflow: hidden;
+  background-color: rgba(255, 255, 255, 0.775) !important;
+}
+.admin-layout .admin-content-inner .data-table .MuiTable-root,
+.admin-layout .admin-content-inner .data-table .MuiTableBody-root,
+.admin-layout .admin-content-inner .data-table .MuiTableBody-root .MuiTableCell-root {
+  background-color: transparent;
+}
+.admin-layout .admin-content-inner .data-table .MuiTableHead-root .MuiTableCell-head {
+  background-color: var(--sp-table-header) !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.admin-layout .admin-content-inner .data-table-pagination {
+  background-color: var(--sp-surface) !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.admin-content-inner :is(.stat-card, .dashboard-page .stat-card) {
+  padding: 20px;
+}
+.admin-content-inner .dashboard-stat-skeleton {
+  background: var(--ui-surface) !important;
+  border: 1px solid var(--ui-border) !important;
+  border-radius: 12px;
+  box-shadow: var(--ui-shadow) !important;
+}
+.admin-content-inner :is(.stat-card, .dashboard-page .stat-card)::before { display: none; }
+.admin-content-inner :is(.stat-card, .dashboard-page .stat-card):hover {
+  border-color: var(--ui-border-strong) !important;
+  box-shadow: var(--ui-shadow-raised) !important;
+  transform: translateY(-1px);
+}
+.admin-content-inner :is(.category-toolbar, .customer-toolbar, .inventory-toolbar,
+  .product-toolbar, .invoice-toolbar, .pos-products-toolbar,
+  .movements-toolbar, .notifications-toolbar, .reports-toolbar, .sales-toolbar,
+  .user-toolbar, .audit-filters-card) { border-radius: 14px; }
+
+/* Forms and controls */
+.admin-content-inner .MuiOutlinedInput-root,
+.admin-content-inner .MuiInputBase-root {
+  border-radius: 10px;
+  background-color: var(--sp-surface);
+}
+.admin-content-inner .MuiInputBase-input,
+.admin-content-inner .MuiSelect-select {
+  color: var(--ui-ink);
+}
+.admin-content-inner .MuiFormLabel-root,
+.admin-content-inner .MuiInputLabel-root {
+  color: var(--ui-muted);
+}
+.admin-content-inner .MuiOutlinedInput-notchedOutline { border-color: var(--ui-border-strong); }
+.admin-content-inner .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: var(--sp-outline-hover);
+}
+.admin-content-inner .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: var(--ui-accent);
+  border-width: 1px;
+}
+.admin-content-inner .MuiOutlinedInput-root.Mui-focused {
+  box-shadow: 0 0 0 3px var(--ui-ring);
+}
+.admin-content-inner .MuiButton-root {
+  min-height: 38px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-transform: none;
+  box-shadow: none;
+  transition: background-color 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+}
+.admin-content-inner .MuiButton-containedPrimary {
+  color: var(--sp-surface);
+  background: var(--primary-gradient) !important;
+}
+.admin-content-inner .MuiButton-containedPrimary:hover {
+  background: var(--primary-dark) !important;
+  box-shadow: 0 3px 8px rgba(81, 53, 245, 0.2);
+  transform: none;
+}
+.admin-content-inner .MuiButton-outlined { border-color: var(--ui-border-strong); }
+.admin-content-inner .MuiIconButton-root { transition: background-color 140ms ease; }
+.admin-content-inner .MuiIconButton-root:hover { box-shadow: none; }
+
+/* Tables */
+.admin-content-inner .data-table-wrapper {
+  overflow: hidden;
+}
+.admin-layout .admin-content-inner .data-table-wrapper {
+  background: var(--sp-surface) !important;
+  border: 1px solid var(--sp-border) !important;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(37, 45, 99, 0.045) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+.admin-content-inner .data-table .MuiTableCell-root {
+  color: var(--ui-ink);
+  border-bottom-color: var(--sp-table-divider);
+  line-height: 1.5;
+}
+.admin-content-inner .data-table .MuiTableHead-root .MuiTableCell-head {
+  color: var(--sp-secondary-text);
+  background: var(--sp-table-header) !important;
+  border-bottom-color: var(--sp-border);
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.015em;
+  text-transform: none;
+}
+.admin-content-inner .data-table .MuiTableBody-root .MuiTableRow-hover:hover {
+  background-color: var(--sp-table-header);
+}
+.admin-content-inner .data-table-pagination {
+  background: var(--sp-surface) !important;
+  border-top-color: var(--sp-border);
+}
+.admin-layout .admin-content-inner .data-table-pagination .MuiPaginationItem-root.Mui-selected {
+  color: var(--sp-surface);
+  background: var(--sp-primary);
+}
+.admin-layout .admin-content-inner .data-table-pagination .MuiPaginationItem-root.Mui-selected:hover {
+  background: var(--sp-primary-dark);
+}
+
+/* Navigation */
+.admin-layout .sidebar {
+  color: var(--sp-sidebar-text);
+  background: var(--sidebar-bg) !important;
+  box-shadow: 10px 0 30px rgba(17, 21, 47, 0.12);
+}
+.admin-layout .sidebar-header,
+.admin-layout .sidebar-footer { border-color: var(--sp-sidebar-divider); }
+.admin-layout .sidebar-footer { background: var(--sp-sidebar-footer-bg); }
+.admin-layout .sidebar-logo-icon,
+.admin-layout .sidebar-user-avatar {
+  background: var(--primary) !important;
+  box-shadow: none;
+}
+.admin-layout .sidebar-nav-list { gap: 4px; }
+.admin-layout .sidebar-nav-link {
+  min-height: 36px;
+  border-radius: 10px;
+  color: var(--sp-sidebar-link-text);
+}
+.admin-layout .sidebar-nav-link:hover { background: rgba(255, 255, 255, 0.08); }
+.admin-layout .sidebar-nav-link.active {
+  color: var(--sp-surface);
+  background: var(--primary-gradient) !important;
+  box-shadow: 0 4px 12px rgba(81, 53, 245, 0.22);
+}
+.admin-layout .sidebar-nav-link.active::before { display: none; }
+.admin-layout .sidebar-logout-btn { border-radius: 9px; }
+
+.admin-layout .app-header {
+  padding-inline: clamp(16px, 2vw, 28px);
+  background: var(--sp-header-glass-bg) !important;
+  border-bottom: 0;
+  box-shadow: none;
+  -webkit-backdrop-filter: blur(var(--sp-header-glass-blur));
+  backdrop-filter: blur(var(--sp-header-glass-blur));
+}
+.admin-layout .app-header::after { display: none; }
+.admin-layout .header-page-title { font-weight: 650; letter-spacing: -0.015em; }
+.admin-layout .header-notification-btn {
+  color: var(--sp-neutral-ink) !important;
+  background: var(--sp-surface) !important;
+  border-color: var(--ui-border) !important;
+  box-shadow: none;
+}
+.admin-layout .header-notification-btn:hover {
+  color: var(--ui-accent) !important;
+  background: var(--sp-neutral-hover) !important;
+  border-color: var(--ui-border-strong) !important;
+  box-shadow: none;
+  transform: none;
+}
+.admin-layout .header-user-trigger { background: var(--sp-surface); border-color: var(--ui-border); box-shadow: none; }
+.admin-layout .header-user-trigger:hover, .admin-layout .header-user-trigger[aria-expanded='true'] {
+  background: var(--sp-neutral-hover);
+  border-color: var(--ui-border-strong);
+  box-shadow: none;
+}
+.admin-layout .header-user-avatar { background: var(--sp-primary) !important; box-shadow: none; }
+
+/* Shared status, empty, form and modal treatments across every module. */
+.admin-content-inner .status-badge--success { color: var(--sp-success-text) !important; background: var(--sp-success-bg) !important; }
+.admin-content-inner .status-badge--warning { color: var(--sp-warning-text) !important; background: var(--sp-warning-bg) !important; }
+.admin-content-inner .status-badge--error { color: var(--sp-danger-text) !important; background: var(--sp-danger-bg) !important; }
+.admin-content-inner .status-badge--info { color: var(--sp-info-text) !important; background: var(--sp-info-bg) !important; }
+.admin-content-inner .status-badge--default { color: var(--sp-default-text) !important; background: var(--sp-default-bg) !important; }
+.admin-content-inner .empty-state-icon {
+  color: var(--ui-accent);
+  background: var(--sp-light-purple);
+  box-shadow: none;
+}
+.admin-content-inner :is(.product-toolbar, .invoice-toolbar, .pos-products-toolbar) {
+  border-radius: 12px;
+}
+.admin-content-inner :is(.MuiDialog-paper, .MuiMenu-paper) {
+  border: 1px solid var(--ui-border);
+  border-radius: 14px;
+  background: var(--sp-surface);
+  box-shadow: var(--sp-shadow-modal-panel);
+}
+.admin-content-inner :is(input, textarea, select) { font-family: var(--font-family); }
+.admin-content-inner :is(.MuiFormLabel-root, .MuiInputLabel-root) { color: var(--ui-muted); }
+.admin-content-inner .MuiCheckbox-root.Mui-checked,
+.admin-content-inner .MuiRadio-root.Mui-checked,
+.admin-content-inner .MuiSwitch-root .Mui-checked { color: var(--ui-accent); }
+.admin-content-inner .MuiPaginationItem-root.Mui-selected {
+  color: var(--sp-surface);
+  background: var(--ui-accent);
+}
+.admin-content-inner .MuiPaginationItem-root.Mui-selected:hover { background: var(--ui-accent-hover); }
+.admin-content-inner .MuiTabs-indicator { background: var(--ui-accent); }
+.admin-content-inner .MuiTab-root.Mui-selected { color: var(--ui-accent); }
+.admin-content-inner :is(.pos-product-card, .notification-card, .dashboard-alert-item):hover {
+  border-color: var(--sp-neutral-border-hover);
+  box-shadow: var(--sp-shadow-card-hover);
+  transform: translateY(-1px);
+}
+.admin-content-inner .pos-product-card:not(.is-in-cart):not(.is-disabled) {
+  background: var(--sp-product-card-hover-bg);
+}
+.admin-content-inner .pos-product-card.is-in-cart {
+  border-color: var(--ui-accent);
+  background: var(--sp-product-card-selected-bg);
+}
+.login-page { background: var(--ui-page) !important; }
+.login-page .login-bg-shape { display: none; }
+.login-page .login-brand-icon { background: var(--ui-accent); }
+.login-page .login-submit-btn,
+.login-page .MuiButton-containedPrimary {
+  background: var(--ui-accent) !important;
+  box-shadow: none !important;
+}
+.login-page :is(.login-submit-btn, .MuiButton-containedPrimary):hover {
+  background: var(--ui-accent-hover) !important;
+  transform: none;
+}
+
+/* Auth screen */
+.auth-layout {
+  background: var(--ui-page) !important;
+}
+.auth-card, .login-card {
+  background: var(--sp-surface) !important;
+  border: 1px solid var(--ui-border) !important;
+  border-radius: 18px;
+  box-shadow: var(--sp-shadow-auth) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+.auth-brand-icon, .login-brand-icon { box-shadow: none; }
+
+@media (max-width: 768px) {
+  .admin-content-inner { padding: 18px 14px 28px; }
+  .admin-content-inner .page-header { align-items: flex-start; }
+  .admin-content-inner .page-header-actions { width: 100%; }
+  .admin-content-inner .page-header-actions > * { max-width: 100%; }
+  .admin-content-inner :is(.dashboard-stats-grid, .dashboard-charts-grid) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .app-header { min-height: 60px; height: 60px; }
+}
+@media (max-width: 520px) {
+  .admin-content-inner { padding: 16px 12px 24px; }
+  .admin-content-inner :is(.dashboard-stats-grid, .dashboard-charts-grid) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .admin-content-inner .page-header-actions { flex-direction: column; align-items: stretch; }
+  .admin-content-inner .page-header-actions .MuiButton-root { width: 100%; }
+  .data-table-container { overscroll-behavior-inline: contain; }
+  .admin-content-inner .data-table-wrapper { max-width: 100%; }
+  .admin-content-inner :is(.category-toolbar, .customer-toolbar, .product-toolbar,
+    .inventory-toolbar, .movements-toolbar, .notifications-toolbar,
+    .reports-toolbar, .sales-toolbar, .user-toolbar) { padding: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+}
+@media print {
+  .admin-content-inner :is(.invoice-sheet, .invoice-sheet *) {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}

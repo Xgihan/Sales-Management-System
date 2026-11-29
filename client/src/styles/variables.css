@@ -1,0 +1,210 @@
+:root {
+  color-scheme: light;
+
+  /* Sales Pro palette */
+  --sp-primary: #5135F5;
+  --sp-secondary: #684DFB;
+  --sp-accent: #8B5CF6;
+  --sp-primary-dark: #4528E8;
+  --sp-sidebar: #11152F;
+  --sp-page: #F5F6FF;
+  --sp-surface: #FFFFFF;
+  --sp-surface-subtle: #F8F7FF;
+  --sp-primary-text: #111638;
+  --sp-brand-ink: #312E81;
+  --sp-secondary-text: #68738F;
+  --sp-muted-text: #94A3B8;
+  --sp-border: #E8EAF5;
+  --sp-border-strong: #D7D9E8;
+  --sp-border-subtle: #F1F2FA;
+  --sp-outline-hover: #C9C4FA;
+  --sp-light-purple: #EEEAFE;
+  --sp-light-purple-alt: #E3DEFF;
+  --sp-table-header: var(--sp-surface-subtle);
+  --sp-table-divider: #F0F1F8;
+  --sp-outline-purple: #DCD9FA;
+  --sp-unread-surface: #FBFAFF;
+  --sp-audit-surface: #F4F1FF;
+  --sp-audit-border: #E8E3FF;
+  --sp-hover-purple-border: #CFC8FF;
+  --sp-selection-ink: #312E81;
+  --sp-selection-bg: #E0E7FF;
+  --sp-neutral-ink: #475569;
+  --sp-neutral-hover: #F8FAFC;
+  --sp-neutral-border-hover: #CBD5E1;
+  --sp-surface-hover: rgba(255, 255, 255, 0.96);
+  --sp-sidebar-text: #E9EAFF;
+  --sp-sidebar-link-text: rgba(244, 246, 255, 0.82);
+  --sp-sidebar-divider: rgba(226, 232, 240, 0.1);
+  --sp-sidebar-footer-bg: rgba(255, 255, 255, 0.035);
+  --sp-header-glass-bg: rgba(245, 246, 255, 0.92);
+  --sp-header-glass-blur: 12px;
+  --sp-product-card-hover-bg: rgba(255, 255, 255, 0.58);
+  --sp-product-card-selected-bg: #EEEDFF;
+
+  /* Semantic colors */
+  --sp-success: #10B981;
+  --sp-success-bg: #D1FAE5;
+  --sp-success-border: rgba(22, 163, 74, 0.16);
+  --sp-success-text: #047857;
+  --sp-warning: #F59E0B;
+  --sp-warning-bg: #FEF3C7;
+  --sp-warning-border: rgba(217, 119, 6, 0.16);
+  --sp-warning-text: #A16207;
+  --sp-danger: #EF4444;
+  --sp-danger-bg: #FEE2E2;
+  --sp-danger-border: rgba(220, 38, 38, 0.16);
+  --sp-danger-text: #B91C1C;
+  --sp-info: #3B82F6;
+  --sp-info-bg: #DBEAFE;
+  --sp-info-text: #1D4ED8;
+  --sp-default-bg: #F1F5F9;
+  --sp-default-text: #475569;
+
+  /* Gradients, elevation, and control surfaces */
+  --sp-gradient-primary: linear-gradient(110deg, var(--sp-secondary), var(--sp-primary));
+  --sp-shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(15, 23, 42, 0.035);
+  --sp-shadow-md: 0 8px 20px rgba(15, 23, 42, 0.08);
+  --sp-shadow-lg: 0 18px 42px rgba(15, 23, 42, 0.14);
+  --sp-shadow-panel: 0 2px 6px rgba(37, 45, 99, 0.035), 0 6px 16px rgba(37, 45, 99, 0.035);
+  --sp-shadow-panel-raised: 0 8px 22px rgba(37, 45, 99, 0.075);
+  --sp-shadow-dialog: 0 20px 48px rgba(17, 22, 56, 0.14);
+  --sp-shadow-focus: 0 0 0 3px rgba(81, 53, 245, 0.14);
+  --sp-shadow-brand-icon: 0 9px 22px rgba(81, 53, 245, 0.09);
+  --sp-shadow-control-inset: inset 0 1px 0 rgba(255, 255, 255, 0.88);
+  --sp-shadow-input-focus: 0 0 0 2px rgba(81, 53, 245, 0.045), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --sp-shadow-primary-button: 0 5px 13px rgba(81, 53, 245, 0.19);
+  --sp-shadow-primary-button-hover: 0 7px 16px rgba(81, 53, 245, 0.23);
+  --sp-shadow-table: 0 5px 16px rgba(37, 45, 99, 0.05);
+  --sp-shadow-modal-panel: 0 18px 42px rgba(17, 22, 56, 0.14);
+  --sp-shadow-auth: 0 18px 42px rgba(17, 22, 56, 0.12);
+  --sp-shadow-card-hover: 0 5px 14px rgba(15, 23, 42, 0.065);
+  --sp-shadow-button-hover: 0 2px 8px rgba(81, 53, 245, 0.2);
+  --sp-shadow-menu: 0 12px 32px rgba(17, 22, 56, 0.12);
+  --sp-shadow-toolbar: 0 4px 11px rgba(58, 48, 132, 0.03), inset 0 1px 0 rgba(255, 255, 255, 0.87);
+  --sp-shadow-form: 0 4px 11px rgba(58, 48, 132, 0.028), inset 0 1px 0 rgba(255, 255, 255, 0.88);
+  --sp-brand-outline-soft: rgba(81, 53, 245, 0.08);
+  --sp-brand-outline-hover: rgba(81, 53, 245, 0.22);
+  --sp-brand-outline-focus: rgba(81, 53, 245, 0.28);
+  --sp-page-decoration:
+    radial-gradient(ellipse at 88% 0, rgba(104, 77, 251, 0.09), transparent 42%),
+    repeating-linear-gradient(135deg, transparent 0 185px, rgba(104, 77, 251, 0.022) 185px 186px, transparent 186px 330px);
+  --sp-glass-panel-bg: rgba(255, 255, 255, 0.95);
+  --sp-glass-panel-border: rgba(232, 234, 245, 0.96);
+  --sp-glass-panel-shadow: 0 2px 7px rgba(37, 45, 99, 0.023), inset 0 1px rgba(255, 255, 255, 0.91);
+  --sp-glass-panel-blur: 6px;
+  --sp-glass-panel-saturation: 112.5%;
+  --sp-glass-toolbar-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.86), rgba(238, 234, 254, 0.75));
+  --sp-glass-filter-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.88), rgba(238, 234, 254, 0.78));
+  --sp-glass-input-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.84), rgba(238, 234, 254, 0.76));
+  --sp-glass-input-hover: linear-gradient(135deg, rgba(255, 255, 255, 0.90), rgba(238, 234, 254, 0.84));
+  --sp-glass-input-focus: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(238, 234, 254, 0.85));
+  --sp-glass-form-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.89), rgba(238, 234, 254, 0.74));
+  --sp-glass-control-border: rgba(129, 112, 220, 0.14);
+  --sp-glass-control-blur: 6px;
+  --sp-glass-control-saturation: 118%;
+  --sp-glass-container-blur: 8px;
+  --sp-glass-container-saturation: 120%;
+
+  /* Typography */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 0.9375rem;
+  --font-size-lg: 1rem;
+  --font-size-xl: 1.125rem;
+  --font-size-2xl: clamp(1.5rem, 1.38rem + 0.45vw, 1.875rem);
+  --font-size-h1: 2rem;
+  --font-size-h2: 1.5rem;
+  --font-size-h3: 1.25rem;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Spacing, radii, and layout */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-page: clamp(1rem, 0.72rem + 1.15vw, 1.75rem);
+  --space-section: clamp(1rem, 0.8rem + 0.85vw, 1.5rem);
+  --space-card: clamp(1rem, 0.86rem + 0.55vw, 1.5rem);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-pill: 999px;
+  --sp-radius-dialog: 16px;
+  --sp-radius-pagination: 9px;
+  --sidebar-width: 260px;
+  --sidebar-collapsed: 72px;
+  --header-height: 58px;
+  --transition: all 0.2s ease;
+
+  /* Backward-compatible aliases used by existing page styles */
+  --primary: var(--sp-primary);
+  --primary-dark: var(--sp-primary-dark);
+  --primary-light: var(--sp-secondary);
+  --primary-bg: var(--sp-light-purple);
+  --primary-gradient: var(--sp-gradient-primary);
+  --sidebar-bg: var(--sp-sidebar);
+  --secondary: var(--sp-secondary);
+  --bg-main: var(--sp-page);
+  --bg-surface: var(--sp-surface);
+  --text-primary: var(--sp-primary-text);
+  --text-secondary: var(--sp-secondary-text);
+  --text-muted: var(--sp-muted-text);
+  --border-color: var(--sp-border);
+  --border-light: var(--sp-border-subtle);
+  --success: var(--sp-success);
+  --success-light: var(--sp-success-bg);
+  --warning: var(--sp-warning);
+  --warning-light: var(--sp-warning-bg);
+  --error: var(--sp-danger);
+  --error-light: var(--sp-danger-bg);
+  --info: var(--sp-info);
+  --info-light: var(--sp-info-bg);
+  --shadow-sm: var(--sp-shadow-sm);
+  --shadow-md: var(--sp-shadow-md);
+  --shadow-lg: var(--sp-shadow-lg);
+  --glass-bg: rgba(255, 255, 255, 0.84);
+  --glass-border: var(--sp-border);
+
+  /* Shared UI aliases */
+  --ui-page: var(--sp-page);
+  --ui-surface: var(--sp-surface);
+  --ui-surface-subtle: var(--sp-light-purple);
+  --ui-border: var(--sp-border);
+  --ui-border-strong: var(--sp-border-strong);
+  --ui-ink: var(--sp-primary-text);
+  --ui-muted: var(--sp-secondary-text);
+  --ui-accent: var(--sp-primary);
+  --ui-accent-hover: var(--sp-primary-dark);
+  --ui-ring: rgba(81, 53, 245, 0.14);
+  --ui-shadow: var(--sp-shadow-panel);
+  --ui-shadow-raised: var(--sp-shadow-panel-raised);
+}
+
+.admin-layout:not(.dashboard-layout) {
+  --sp-header-glass-bg: rgba(245, 246, 255, 0.94);
+  --sp-header-glass-blur: 9px;
+  --sp-glass-panel-bg: rgba(255, 255, 255, 0.9625);
+  --sp-glass-panel-border: rgba(232, 234, 245, 0.97);
+  --sp-glass-panel-blur: 4.5px;
+  --sp-glass-panel-saturation: 109.4%;
+  --sp-glass-toolbar-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.895), rgba(238, 234, 254, 0.8125));
+  --sp-glass-filter-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.91), rgba(238, 234, 254, 0.835));
+  --sp-glass-input-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.88), rgba(238, 234, 254, 0.82));
+  --sp-glass-input-hover: linear-gradient(135deg, rgba(255, 255, 255, 0.925), rgba(238, 234, 254, 0.88));
+  --sp-glass-input-focus: linear-gradient(135deg, rgba(255, 255, 255, 0.94), rgba(238, 234, 254, 0.8875));
+  --sp-glass-form-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.9175), rgba(238, 234, 254, 0.805));
+  --sp-glass-control-border: rgba(129, 112, 220, 0.11);
+  --sp-glass-control-blur: 4.5px;
+  --sp-glass-control-saturation: 113.5%;
+  --sp-glass-container-blur: 6px;
+  --sp-glass-container-saturation: 115%;
+}
